@@ -77,7 +77,7 @@ export default function Contact() {
                     Suite 1 shop 10/670 Bellarine Highway, Leopold 3224
                   </p>
                   <a
-                    href="https://maps.app.goo.gl/G8BzufMBjC2e8XzYA"
+                    href="https://maps.app.goo.gl/1rxuz9Hu3mmBBjfM9"
                     target="_blank"
                     rel="noreferrer"
                     className="inline-block px-6 py-3 bg-primary text-white rounded-lg hover:bg-primary/90 transition-colors font-medium shadow-sm hover:shadow-md"
