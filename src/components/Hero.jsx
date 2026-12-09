@@ -33,7 +33,7 @@ export default function Hero() {
           transition={{ ...springConfig, delay: 0.5 }}
           className="text-4xl md:text-5xl font-playfair text-ink"
         >
-          Relax. Heal. Rebalance.
+          Thai Massage in Leopold
         </Motion.h1>
         <Motion.p
           initial={{ opacity: 0, y: 40, filter: "blur(16px)" }}
@@ -41,7 +41,7 @@ export default function Hero() {
           transition={{ ...springConfig, delay: 0.8 }}
           className="mt-4 max-w-2xl text-lg text-ink/80"
         >
-          One massage treatment room located within Deeluscious and Trimtrove barber in Leopold
+          Book a traditional Thai, relaxation or combination massage at our studio on Bellarine Highway.
         </Motion.p>
         <Motion.div
           initial={{ opacity: 0, y: 40, filter: "blur(16px)" }}
