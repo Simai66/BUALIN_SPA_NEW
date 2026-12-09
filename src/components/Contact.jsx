@@ -23,7 +23,7 @@ export default function Contact() {
               {/* Opening Hours */}
               <div className="space-y-3">
                 <h3 className="text-2xl font-playfair font-semibold text-ink">Opening Hours</h3>
-                <p className="text-ink/80">Open daily: 10:00 AM – 6:00 PM</p>
+                <p className="text-ink/80">Open daily: 10:00 AM – 6:30 PM</p>
               </div>
 
               {/* Get in Touch */}

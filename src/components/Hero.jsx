@@ -22,14 +22,7 @@ export default function Hero() {
   };
 
   return (
-    <section ref={ref} className="relative pt-24">
-      {/* Background image layer */}
-      <div
-        className="absolute inset-0 -z-20 bg-center bg-cover"
-        style={{ backgroundImage: "url('/images/hero-photo.jpeg')" }}
-      />
-      {/* Soft gradient overlay for readability */}
-      <div className="absolute inset-0 -z-10 bg-gradient-to-b from-white/70 via-white/50 to-beige/40" />
+    <section ref={ref} className="relative bg-white pt-24">
       <Motion.div 
         className="container-w min-h-[60vh] flex flex-col items-center justify-center text-center py-16"
         style={{ opacity, filter: useTransform(blur, (value) => `blur(${value}px)`) }}
@@ -40,7 +33,7 @@ export default function Hero() {
           transition={{ ...springConfig, delay: 0.5 }}
           className="text-4xl md:text-5xl font-playfair text-ink"
         >
-          Thai Massage in Leopold
+          Relax. Heal. Rebalance.
         </Motion.h1>
         <Motion.p
           initial={{ opacity: 0, y: 40, filter: "blur(16px)" }}
@@ -48,7 +41,7 @@ export default function Hero() {
           transition={{ ...springConfig, delay: 0.8 }}
           className="mt-4 max-w-2xl text-lg text-ink/80"
         >
-          Book a traditional Thai, relaxation or combination massage at our studio on Bellarine Highway.
+          One massage treatment room located within Deeluscious and Trimtrove barber in Leopold
         </Motion.p>
         <Motion.div
           initial={{ opacity: 0, y: 40, filter: "blur(16px)" }}
