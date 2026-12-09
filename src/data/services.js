@@ -6,7 +6,7 @@ export const services = [
     photo: 'photo2',
     bookingUrl: 'https://book.squareup.com/appointments/5btap1cnsywghf/location/L78WC3SYY14NQ/services/ZWBRMP2ZD6TWLMEWO7AROBGY',
     description:
-      "Experience a shooting soft to medium pressure massage designed to melt away tention and restore ballance. it's come with warm aromatic essential oils to enhance relaxation, ease muscle stiffness, and clam the mind .",
+      'A soothing massage with light to medium pressure and warm aromatic essential oils. Choose this treatment if you prefer gentler pressure.',
     items: [
       { duration: '60 Minutes', price: '$95' },
       { duration: '90 Minutes', price: '$135' },
@@ -19,7 +19,7 @@ export const services = [
     photo: 'photo4',
     bookingUrl: 'https://book.squareup.com/appointments/5btap1cnsywghf/location/L78WC3SYY14NQ/services/UB7RBSE4EQDDL7ZLUWYUAY5P',
     description:
-      'This specialized treatment is a Thai Combination Massage that expertly fuses traditional Thai therapeutic techniques with the soothing, deep relaxation of an oil massage, all while utilizing warm coconut oil. This blend is specifically designed to provide intense stress relief and combat deep tiredness.',
+      'This treatment combines traditional Thai massage techniques with a relaxing oil massage using warm coconut oil.',
     items: [
       { duration: '60 Minutes', price: '$95' },
       { duration: '90 Minutes', price: '$135' },
@@ -32,7 +32,7 @@ export const services = [
     photo: 'photo_1',
     bookingUrl: 'https://book.squareup.com/appointments/5btap1cnsywghf/location/L78WC3SYY14NQ/services/6R3K376KL7PJXKBFNSQJQIKK',
     description:
-      'Traditional Thai Massage (Nuad Thai) is a powerful healing art that blends deep compression with assisted yoga stretching. The therapist uses their body to apply targeted pressure to energy channels, effectively relieving chronic pain, restoring flexibility, and boosting your natural energy.',
+      'Traditional Thai massage (Nuad Thai) uses targeted pressure and assisted stretches. Choose this treatment if you prefer firmer pressure and want stretching included in your session.',
     items: [
       { duration: '60 Minutes', price: '$95' },
       { duration: '90 Minutes', price: '$135' },
