@@ -9,6 +9,7 @@ export const services = [
       'A soothing massage with light to medium pressure and warm aromatic essential oils. Choose this treatment if you prefer gentler pressure.',
     items: [
       { duration: '60 Minutes', price: '$95' },
+      { duration: '75 Minutes', price: '$115' },
       { duration: '90 Minutes', price: '$135' },
       { duration: '120 Minutes', price: '$180' },
     ],
@@ -22,6 +23,7 @@ export const services = [
       'This treatment combines traditional Thai massage techniques with a relaxing oil massage using warm coconut oil.',
     items: [
       { duration: '60 Minutes', price: '$95' },
+      { duration: '75 Minutes', price: '$115' },
       { duration: '90 Minutes', price: '$135' },
       { duration: '120 Minutes', price: '$180' },
     ],
@@ -35,6 +37,7 @@ export const services = [
       'Traditional Thai massage (Nuad Thai) uses targeted pressure and assisted stretches. Choose this treatment if you prefer firmer pressure and want stretching included in your session.',
     items: [
       { duration: '60 Minutes', price: '$95' },
+      { duration: '75 Minutes', price: '$115' },
       { duration: '90 Minutes', price: '$135' },
       { duration: '120 Minutes', price: '$180' },
     ],

@@ -68,18 +68,26 @@ export default function Services() {
               />
               <h3 className="mt-4 text-xl font-semibold text-ink">{s.title}</h3>
               {s.description && (
-                <p className="mt-2 text-ink/70 text-sm leading-relaxed">{s.description}</p>
+                <p className="mt-2 flex-1 text-ink/70 text-sm leading-relaxed">{s.description}</p>
               )}
               <div className="my-3 text-center text-beige/70">✦ ✧ ✦</div>
-              <ul className="mt-2 space-y-2">
-                {s.items.map((it, idx) => (
-                  <li key={idx} className="flex items-center justify-between text-sm">
-                    <span className="text-ink/80">{it.duration}</span>
-                    <span className="font-semibold text-primary">{it.price}</span>
-                  </li>
-                ))}
-              </ul>
-              <div className="mt-auto pt-4 flex gap-3">
+              <table className="mt-2 w-full text-sm" aria-label={`${s.title} prices`}>
+                <thead className="sr-only">
+                  <tr>
+                    <th scope="col">Duration</th>
+                    <th scope="col">Price</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {s.items.map((it) => (
+                    <tr key={it.duration}>
+                      <td className="py-1 pr-3 text-ink/80">{it.duration}</td>
+                      <td className="py-1 text-right font-semibold text-primary">{it.price}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+              <div className="pt-4 flex gap-3">
                 <a href={s.bookingUrl || 'https://app.squareup.com/appointments/book/5btap1cnsywghf/L78WC3SYY14NQ/start'} target="_blank" rel="noopener noreferrer" className="btn btn-primary w-full md:w-auto">Book</a>
               </div>
             </div>
