@@ -4,20 +4,20 @@ import aromaImg from '../assets/aroma.svg';
 import footImg from '../assets/foot.svg';
 // Real photos for services
 import photo1 from '../assets/photo.jpeg';
-import photo2 from '../assets/photo2.png';
+import photo2 from '../assets/photo2.webp';
 import photoRex from '../assets/photo_rex.png';
-import hotstoneImg from '../assets/Hot_stone.png';
-import herbalImg from '../assets/Herbal_comp.png';
-import photo4 from '../assets/photo4.png';
+import hotstoneImg from '../assets/Hot_stone.webp';
+import herbalImg from '../assets/Herbal_comp.webp';
+import photo4 from '../assets/photo4.webp';
 import photoEiei from '../assets/photo-eiei.jpeg';
-import photo_1 from '../assets/photo_1.png';
+import photo_1 from '../assets/photo_1.webp';
 import photo3 from '../assets/photo3.png';
 import logoImg from '../assets/logo.jpeg';
 import spaBanner from '../assets/spa_banner.svg';
 import shop1 from '../assets/shop1.jpeg';
 import shop from '../assets/shop.jpeg';
-import Hot_stone from '../assets/Hot_stone.png';
-import Herbal_comp from '../assets/Herbal_comp.png';
+import Hot_stone from '../assets/Hot_stone.webp';
+import Herbal_comp from '../assets/Herbal_comp.webp';
 
 
 // Map service photo keys to actual images
